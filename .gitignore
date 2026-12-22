@@ -1,0 +1,5 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/onet/
+improved/inputs/eloundou/

@@ -1,0 +1,32 @@
+Made-up files only (header MADE UP, FOR EXECUTION ONLY). Each check: passed or failed.
+First run (2026-12-18), since replaced: T1 wage step (byocc) recovers planted task coefficients within 0.05: failed; T1 wage step (interacted) recovers planted task coefficients within 0.05: failed. Cause: imprecision with an error term, and experience equal to the sum of task experience (not identified separately). Replaced by the no-error T1.
+2026-12-21: T1u added. The byocc method then in use failed it (occupation intercepts); passed after the correction in code/03_wage_regression.py.
+2026-12-21: the last check (switches) failed in a fresh copy, since 04_model.py did not create its --out folder; corrected in 03 and 04.
+T0a made-up set, exact adoption, written: passed
+T0b made-up set, 0/1 adoption at the paper's sample size, written: passed
+T0d match rule of Table F.4: a gap of 0.0048 matches, a gap of 0.0052 does not: passed
+T0c made-up set, wages without error, written: passed
+T1 identity: experience equals the sum of task experience in the made-up LIAB: passed
+T1 wage step (byocc), no wage error: identified task coefficients equal planted (1e-4): passed
+T1 wage step (byocc), no wage error: experience terms give the planted prediction (1e-4): passed
+T1 wage step (byocc), no wage error: occupation intercepts equal planted (1e-4): passed
+T1 wage step (interacted), no wage error: identified task coefficients equal planted (1e-4): passed
+T1 wage step (interacted), no wage error: experience terms give the planted prediction (1e-4): passed
+T1 wage step (interacted), no wage error: occupation intercepts equal planted (1e-4): passed
+T1u made-up set, wages without error, industries differ by occupation, written: passed
+T1u wage step (byocc): occupation intercepts equal planted (1e-4): passed
+T1u wage step (byocc): identified task coefficients equal planted (1e-4): passed
+T1u wage step (interacted): occupation intercepts equal planted (1e-4): passed
+T1u wage step (interacted): identified task coefficients equal planted (1e-4): passed
+T2 Full: log user costs within 0.05 of planted: passed
+T2 Full: psi within 0.05 of planted: passed
+T2 Full: gamma within 0.05 of planted: passed
+T2 Full: R2 above 0.999 when adoption is the planted probability: passed
+T2 R2 weakly increasing over Exposure, User Cost, Comparative Advantage, Full: passed
+T2 parameter counts 1, 9, 10, 15: passed
+T2 MAIC - 2N and MBIC - N log O equal Q computed again from the shares: passed
+T2 R2 equals 1 - Q / weighted total sum of squares, computed again from the shares: passed
+T3 chain runs end to end (03 then 04) at the paper's sample size: passed
+T3 Table 4 layout: four rows, R2, Corr, MAIC, MBIC finite: passed
+T3 R2 weakly increasing across the nested specifications: passed
+T3 switches --wage raw --trunc none --tss-mean w run: passed

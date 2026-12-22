@@ -1,0 +1,55 @@
+rater,aggregation,k,task,e_k,zai_ours,zai_printed
+gpt4,a_mean_of_leaf_gwas,1,Information Input,0.3826123067309814,1.6197277835343298,1.657
+gpt4,a_mean_of_leaf_gwas,2,Identifying Objects,0.31076494412151895,1.450883833419393,1.314
+gpt4,a_mean_of_leaf_gwas,3,Information Processing,0.4990938946450858,1.9963821349141984,2.112
+gpt4,a_mean_of_leaf_gwas,4,Reasoning/Decision,0.5047720993427699,2.0192723363786116,2.14
+gpt4,a_mean_of_leaf_gwas,5,Manual Work Activities,0.04029318092050058,1.0419848855082094,1.038
+gpt4,a_mean_of_leaf_gwas,6,Technical Activities,0.5453573462810881,2.1995296565778486,2.711
+gpt4,a_mean_of_leaf_gwas,7,Communicating and Interacting,0.3711529029781582,1.5902116821973131,1.544
+gpt4,a_mean_of_leaf_gwas,8,Coordinating/Developing,0.2674328521547567,1.3650625788248596,1.481
+gpt4,a_mean_of_leaf_gwas,9,Administering,0.4229377089707564,1.7329151731893766,1.767
+gpt4,b_mean_over_dwas,1,Information Input,0.390370648417588,1.6403409668584767,1.657
+gpt4,b_mean_over_dwas,2,Identifying Objects,0.24653858487232444,1.3272079763109674,1.314
+gpt4,b_mean_over_dwas,3,Information Processing,0.49826692909301296,1.9930916616524632,2.112
+gpt4,b_mean_over_dwas,4,Reasoning/Decision,0.5269829341753766,2.114088628613585,2.14
+gpt4,b_mean_over_dwas,5,Manual Work Activities,0.03457667609020423,1.0358150411678213,1.038
+gpt4,b_mean_over_dwas,6,Technical Activities,0.5671189008116233,2.3101031712286204,2.711
+gpt4,b_mean_over_dwas,7,Communicating and Interacting,0.3333382579998562,1.500011080581529,1.544
+gpt4,b_mean_over_dwas,8,Coordinating/Developing,0.326943301402181,1.4857589294977718,1.481
+gpt4,b_mean_over_dwas,9,Administering,0.418219582309832,1.7188615663110174,1.767
+gpt4,c_mean_over_task_dwa_pairs,1,Information Input,0.39549071618037135,1.654234313295305,1.657
+gpt4,c_mean_over_task_dwa_pairs,2,Identifying Objects,0.23404947916666666,1.3055673608159795,1.314
+gpt4,c_mean_over_task_dwa_pairs,3,Information Processing,0.5238095238095238,2.1,2.112
+gpt4,c_mean_over_task_dwa_pairs,4,Reasoning/Decision,0.5320261437908497,2.136871508379888,2.14
+gpt4,c_mean_over_task_dwa_pairs,5,Manual Work Activities,0.03619951609901358,1.0375591387467413,1.038
+gpt4,c_mean_over_task_dwa_pairs,6,Technical Activities,0.5899752036840241,2.4388768898488125,2.711
+gpt4,c_mean_over_task_dwa_pairs,7,Communicating and Interacting,0.34657534246575344,1.5303983228511528,1.544
+gpt4,c_mean_over_task_dwa_pairs,8,Coordinating/Developing,0.32659538924156367,1.4849913172909948,1.481
+gpt4,c_mean_over_task_dwa_pairs,9,Administering,0.4470588235294118,1.8085106382978722,1.767
+human,a_mean_of_leaf_gwas,1,Information Input,0.3574265704369731,1.5562423747898138,1.657
+human,a_mean_of_leaf_gwas,2,Identifying Objects,0.2293320698397686,1.29757572732018,1.314
+human,a_mean_of_leaf_gwas,3,Information Processing,0.4148410921651652,1.708937498191956,2.112
+human,a_mean_of_leaf_gwas,4,Reasoning/Decision,0.486536951265915,1.947559814606806,2.14
+human,a_mean_of_leaf_gwas,5,Manual Work Activities,0.01533173969978129,1.0155704619697061,1.038
+human,a_mean_of_leaf_gwas,6,Technical Activities,0.3960999644029765,1.6559031976399654,2.711
+human,a_mean_of_leaf_gwas,7,Communicating and Interacting,0.3827151858382531,1.619997733717082,1.544
+human,a_mean_of_leaf_gwas,8,Coordinating/Developing,0.2979462961971896,1.4243924568495339,1.481
+human,a_mean_of_leaf_gwas,9,Administering,0.25140839662305164,1.3358418602198194,1.767
+human,b_mean_over_dwas,1,Information Input,0.36588377709506087,1.5769979758898407,1.657
+human,b_mean_over_dwas,2,Identifying Objects,0.12604471991895905,1.1442233061481946,1.314
+human,b_mean_over_dwas,3,Information Processing,0.42529129332949683,1.7400119197660395,2.112
+human,b_mean_over_dwas,4,Reasoning/Decision,0.5124177078596426,2.050935844306946,2.14
+human,b_mean_over_dwas,5,Manual Work Activities,0.015643610731868682,1.0158922224739149,1.038
+human,b_mean_over_dwas,6,Technical Activities,0.4483142173224845,1.8126260117610171,2.711
+human,b_mean_over_dwas,7,Communicating and Interacting,0.3608648755795474,1.5646143699374497,1.544
+human,b_mean_over_dwas,8,Coordinating/Developing,0.36273390494459923,1.5692032068849746,1.481
+human,b_mean_over_dwas,9,Administering,0.2833819151755984,1.395443432389845,1.767
+human,c_mean_over_task_dwa_pairs,1,Information Input,0.3448275862068966,1.5263157894736843,1.657
+human,c_mean_over_task_dwa_pairs,2,Identifying Objects,0.1123046875,1.1265126512651265,1.314
+human,c_mean_over_task_dwa_pairs,3,Information Processing,0.43533549783549785,1.7709631049353138,2.112
+human,c_mean_over_task_dwa_pairs,4,Reasoning/Decision,0.5117647058823529,2.048192771084337,2.14
+human,c_mean_over_task_dwa_pairs,5,Manual Work Activities,0.016285129350455983,1.0165547251915619,1.038
+human,c_mean_over_task_dwa_pairs,6,Technical Activities,0.47892313142047466,1.919102651257648,2.711
+human,c_mean_over_task_dwa_pairs,7,Communicating and Interacting,0.3844178082191781,1.6244784422809457,1.544
+human,c_mean_over_task_dwa_pairs,8,Coordinating/Developing,0.337788172402272,1.510090817356206,1.481
+human,c_mean_over_task_dwa_pairs,9,Administering,0.2819004524886878,1.3925645872715815,1.767

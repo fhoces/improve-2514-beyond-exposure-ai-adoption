@@ -1,0 +1,3 @@
+file	address	date	sha256	note
+inputs/eloundou/full_labelset.tsv	https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/full_labelset.tsv	2026-12-18	094378905e1f3349e50a9a83dc69643a2ef227954d611c8316a46da08cb3d8de	fetched by script
+inputs/onet/db_27_2_text.zip	https://www.onetcenter.org/dl_files/database/db_27_2_text.zip	2026-12-18	e5f89d41a7dcb4adf93622037a83ac93a8a1e73f2b34115e5b3de423681b843c	fetched by script; unzipped to inputs/onet/db_27_2_text/ (O*NET 27.2, CC BY 4.0)

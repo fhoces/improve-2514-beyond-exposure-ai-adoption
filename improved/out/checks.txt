@@ -1,0 +1,90 @@
+Checks of census entry 2514 (18 December 2026; counts by code since 21 December 2026). Public data only: Eloundou et al. labels
+(GPTs-are-GPTs, full_labelset.tsv) and O*NET 27.2. No number from made-up files appears here.
+
+A. Table F.4: exposure of the 37 leaf GWAs (Eloundou beta, task scores averaged to DWAs, DWAs to leaf GWAs).
+Match rule: equal after rounding to three decimals, or an unrounded gap of at most 0.005.
+  rater gpt4: 23 of 37 match; 2 equal at three decimals; largest gap 0.048; rank correlation 0.990
+  rater human: 1 of 37 match; 0 equal at three decimals; largest gap 0.312; rank correlation 0.870
+  rater gpt4, each leaf (ours, printed, verdict):
+    Performing General Physical Activities (cluster 5): 0.006, 0.008, match
+    Operating Vehicles, Mechanized Devices, or Equipment (cluster 5): 0.012, 0.013, match
+    Handling and Moving Objects (cluster 5): 0.033, 0.036, match
+    Repairing and Maintaining Mechanical Equipment (cluster 6): 0.048, 0.053, match
+    Controlling Machines and Processes (cluster 5): 0.110, 0.108, match
+    Coaching and Developing Others (cluster 8): 0.098, 0.126, miss
+    Assisting and Caring for Others (cluster 7): 0.131, 0.132, match
+    Inspecting Equipment, Structures, or Materials (cluster 2): 0.194, 0.193, match
+    Training and Teaching Others (cluster 8): 0.224, 0.226, match
+    Establishing and Maintaining Interpersonal Relationships (cluster 7): 0.272, 0.267, miss
+    Monitoring Processes, Materials, or Surroundings (cluster 1): 0.289, 0.290, match
+    Identifying Objects, Actions, and Events (cluster 2): 0.383, 0.335, miss
+    Guiding, Directing, and Motivating Subordinates (cluster 8): 0.356, 0.356, match
+    Selling or Influencing Others (cluster 7): 0.349, 0.360, miss
+    Monitoring and Controlling Resources (cluster 9): 0.356, 0.360, match
+    Estimating the Quantifiable Characteristics of Products, Events, or Information (cluster 2): 0.355, 0.365, miss
+    Communicating with Supervisors, Peers, or Subordinates (cluster 7): 0.374, 0.377, match
+    Performing for or Working Directly with the Public (cluster 7): 0.370, 0.378, miss
+    Providing Consultation and Advice to Others (cluster 8): 0.392, 0.389, match
+    Resolving Conflicts and Negotiating with Others (cluster 7): 0.410, 0.402, miss
+    Staffing Organizational Units (cluster 9): 0.438, 0.406, miss
+    Scheduling Work and Activities (cluster 4): 0.412, 0.415, match
+    Organizing, Planning, and Prioritizing Work (cluster 4): 0.444, 0.432, miss
+    Judging the Qualities of Objects, Services, or People (cluster 3): 0.449, 0.457, miss
+    Getting Information (cluster 1): 0.476, 0.474, match
+    Making Decisions and Solving Problems (cluster 4): 0.479, 0.483, match
+    Performing Administrative Activities (cluster 9): 0.474, 0.485, miss
+    Processing Information (cluster 3): 0.509, 0.509, match
+    Communicating with People Outside the Organization (cluster 7): 0.523, 0.513, miss
+    Analyzing Data or Information (cluster 3): 0.518, 0.516, match
+    Updating and Using Relevant Knowledge (cluster 4): 0.515, 0.516, match
+    Evaluating Information to Determine Compliance with Standards (cluster 3): 0.520, 0.519, match
+    Interpreting the Meaning of Information for Others (cluster 7): 0.541, 0.551, miss
+    Thinking Creatively (cluster 4): 0.551, 0.556, match
+    Developing Objectives and Strategies (cluster 4): 0.628, 0.623, match
+    Documenting/Recording Information (cluster 6): 0.799, 0.797, match
+    Working with Computers (cluster 6): 0.789, 0.798, miss
+  Verdict A: partial. The GPT-4 labels are clearly the closer. The cause of the misses is not known.
+  Not tested: Table F.4 prints "Interacting With Computers", which O*NET 27.2 names "Working with Computers", so the
+  authors may have used another O*NET release. No other release was run: the variants were fixed before the results.
+
+B. Table 5, column Z_AI = 1/(1 - e_k) for the nine clusters. Match rule: within 4 percent in levels.
+  gpt4, a_mean_of_leaf_gwas: 4 of 9 within 4 percent
+  gpt4, b_mean_over_dwas: 7 of 9 within 4 percent
+  gpt4, c_mean_over_task_dwa_pairs: 8 of 9 within 4 percent
+  human, a_mean_of_leaf_gwas: 3 of 9 within 4 percent
+  human, b_mean_over_dwas: 2 of 9 within 4 percent
+  human, c_mean_over_task_dwa_pairs: 2 of 9 within 4 percent
+  chosen variant (gpt4, mean over task and DWA pairs), each task (ours, printed, gap, verdict):
+    1 Information Input: 1.654, 1.657, -0.2 percent, match
+    2 Identifying Objects: 1.306, 1.314, -0.6 percent, match
+    3 Information Processing: 2.100, 2.112, -0.6 percent, match
+    4 Reasoning/Decision: 2.137, 2.140, -0.1 percent, match
+    5 Manual Work Activities: 1.038, 1.038, -0.0 percent, match
+    6 Technical Activities: 2.439, 2.711, -10.0 percent, miss
+    7 Communicating and Interacting: 1.530, 1.544, -0.9 percent, match
+    8 Coordinating/Developing: 1.485, 1.481, +0.3 percent, match
+    9 Administering: 1.809, 1.767, +2.3 percent, match
+  Verdict B: no variant matches all nine; Technical Activities misses under every variant. The chosen variant is the one
+  of the variants listed in out/choices.tsv before the run that came closest to this column, so its agreement is partly
+  by selection.
+
+C. Arithmetic on printed numbers only (no data).
+  Exposure: (MBIC - MAIC)/(log 129 - 2) = 1.05, so N = 1; Q = MAIC - 2N = 5081; Q/(1 - R2) = 5936
+  User Cost: (MBIC - MAIC)/(log 129 - 2) = 8.74, so N = 9; Q = MAIC - 2N = 3121; Q/(1 - R2) = 5933
+  Comparative Advantage: (MBIC - MAIC)/(log 129 - 2) = 9.79, so N = 10; Q = MAIC - 2N = 2880; Q/(1 - R2) = 5938
+  Full: (MBIC - MAIC)/(log 129 - 2) = 15.04, so N = 15; Q = MAIC - 2N = 2606; Q/(1 - R2) = 5936
+  Verdict C: the parameter counts are 1, 9, 10 and 15 (one user cost; nine; nine and psi; nine, psi and five shifters),
+  as coded. The four rows give nearly the same total weighted sum of squares, so R2 = 1 - Q / TSS with one denominator,
+  as coded. User Cost Q = 3121 against 3121 in Table F.5 (Clustered GWAs): match.
+  Table 5, log(Z_AI/r) from the printed Z_AI and r, against the printed column:
+    task 1: -0.363 against -0.363, within the rounding of Z_AI and r
+    task 2: 3.492 against 3.504, within the rounding of Z_AI and r
+    task 3: 4.288 against 4.277, within the rounding of Z_AI and r
+    task 4: 6.059 against 6.150, within the rounding of Z_AI and r
+    task 5: 2.391 against 2.388, within the rounding of Z_AI and r
+    task 6: 7.905 against 8.388, within the rounding of Z_AI and r
+    task 7: 4.777 against 4.809, within the rounding of Z_AI and r
+    task 8: 4.736 against 4.725, within the rounding of Z_AI and r
+    task 9: 5.280 against 5.282, within the rounding of Z_AI and r
+
+D. Main output (Table 4, Full, R2 0.561): not computed. The adoption and wage data are confidential.
