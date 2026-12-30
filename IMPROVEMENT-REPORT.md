@@ -113,7 +113,7 @@ All 31 are in `out/choices.tsv`, with the page of the paper and the reason. The 
 Only the two public files were obtained. The repository holds no input data.
 
 Whoever runs the code on the records can compare with Table 4. The main output matches if the R2 of the full model is
-within 4 percent of 0.561 and the four models keep their order.
+within 10 percent of 0.561 (the census match rule since 29 December 2026; 4 percent when this was written) and the four models keep their order.
 
 ## 8. How to run it
 Python 3 with pandas, numpy and scipy. Run with Python 3.11.11, pandas 2.2.3, numpy 1.26.4 and scipy 1.13.1.
@@ -137,3 +137,7 @@ last needs no confidential data and takes about three minutes with `OMP_NUM_THRE
 - improved/ (the files of this work): `README.md`; `code/`, the scripts; `out/`, the choices, the checks, and the exposure
   and task weights computed from public data; `test/`, the made-up data, the tests and their result; `inputs/SOURCES.tsv`,
   the addresses and checksums of the public files.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change. Of the nine values of Table 5, Technical Activities lies 10.03 percent below the printed value (2.439 against 2.711), just outside the new threshold; the other eight are within 4 percent. The rest of the chain has run only on made-up records, so the level does not rest on these numbers.
