@@ -5,8 +5,8 @@
 | Study | Beyond Exposure: Predicting AI Adoption Based on Comparative Advantage |
 | Authors | Ilse Lindenlaub, Ryungha Oh, María Alejandra Rodríguez and Laura Veldkamp, 2026 |
 | Version used | Cowles Foundation Discussion Paper 2532, May 22, 2026, https://cowles.yale.edu/sites/default/files/2026-06/d2532.pdf (also NBER Working Paper 35271). Page numbers below are those of the PDF file |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 18 December 2026 (searches, code, checks); 21 December 2026 (second run, three corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second run, corrections, report), under the census project's improvement protocol |
 | Cost | 13.19 dollars at API list prices: 10.03 for the plan, code and checks of 18 December and 3.16 for the second check. The estimate before the work was 6 to 13 dollars |
@@ -15,7 +15,7 @@
 The paper builds an index of AI adoption by occupation from German survey and wage records. Its full model accounts for
 56 percent of the variation in adoption across occupations (R2 of 0.561, Table 4, page 33; the abstract says 60%),
 against 14 percent for a model with AI exposure alone. The authors published no code, and the records are confidential.
-This work adds Python code for every step behind Table 4, which moves the study from 3 to 4 of 7: code now exists,
+This work adds Python code for every step behind Table 4, which moves the study from 2 to 3 of 6: code now exists,
 though Table 4 cannot be computed without the records.
 
 ## 2. What the authors published
